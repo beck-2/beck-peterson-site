@@ -1686,3 +1686,8 @@ footer.site-footer {
      the spiral back-link in the top-right corner. */
   pointer-events: none;
 }
+.portal-aside {
+  display: block;
+  margin-top: 0.6em;
+  font-size: 0.4em;
+}

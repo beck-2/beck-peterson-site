@@ -18,7 +18,10 @@ export default function Portal() {
         sizes="100vw"
         style={{ objectFit: "cover" }}
       />
-      <h1 className="portal-message stamp">puzzle hunt: return on the solstice</h1>
+      <h1 className="portal-message stamp">
+        puzzle hunt: return on the solstice
+        <span className="portal-aside">...haha, you thought I meant the winter solstice?</span>
+      </h1>
       <Spiral href="/" size={48} className="portal-spiral-back" ariaLabel="Leave the portal" />
     </div>
   );
